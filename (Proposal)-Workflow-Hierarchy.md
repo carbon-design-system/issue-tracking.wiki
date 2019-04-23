@@ -7,7 +7,7 @@
 As an example...
 
 * Patterns
-*   UI Shell
+* * UI Shell
 * * * MVP UI Shell Epic with clear scope, attached to `Milestone 10.2`
 * * * * Issue
 * * * * Issue
