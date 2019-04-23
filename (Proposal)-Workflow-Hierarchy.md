@@ -7,14 +7,14 @@
 As an example...
 
 * Patterns
-* * UI Shell
-* * * MVP UI Shell Epic with clear scope, attached to `Milestone 10.2`
-* * * * Issue
-* * * * Issue
-* * * * Issue
-* * * UI Shell Panels Epic with clear scope, attached to `Milestone 10.3`
-* * * * Issue
-* * * * Issue
-* * * * Issue
+   * UI Shell
+      * MVP UI Shell Epic with clear scope, attached to `Milestone 10.2`
+         * Issue
+         * Issue
+         * Issue
+   * UI Shell Panels Epic with clear scope, attached to `Milestone 10.3`
+         * Issue
+         * Issue
+         * Issue
 
 In this example, the `UI Shell` project would span two releases, and would then be "complete". The `Patterns` initiative would be ongoing.
