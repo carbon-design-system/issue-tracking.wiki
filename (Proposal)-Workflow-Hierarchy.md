@@ -12,7 +12,7 @@ As an example...
          * Issue
          * Issue
          * Issue
-   * UI Shell Panels Epic with clear scope, attached to `Milestone 10.3`
+      * UI Shell Panels Epic with clear scope, attached to `Milestone 10.3`
          * Issue
          * Issue
          * Issue
